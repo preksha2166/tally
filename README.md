@@ -1,5 +1,7 @@
 # TAlly: a private grading copilot for TAs
 
+[![CI](https://github.com/preksha2166/tally/actions/workflows/ci.yml/badge.svg)](https://github.com/preksha2166/tally/actions/workflows/ci.yml)
+
 TAlly grades student work **on the TA's own laptop** with Gemini Nano. It explains **why** each student lost points, builds a **strengths and weak-areas map** for every student, and drafts a **personal feedback message** that shows each student what they should have written. Students who score low get a **make-up question** after they meet the TA in person. With Nano, the cloud only ever sees anonymized, class-wide patterns.
 
 Built for **#BuildHybridAI 2026** with **Firebase AI Logic hybrid inference** (Web / Chrome).
